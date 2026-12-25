@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kavyashree M. | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Animated Background Layers -->
+  <div class="bg-grid"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Floating Navigation Bar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar glass">
+      <a href="#home" class="logo" data-page="home">
+        <span class="logo-dot"></span> Kavyashree<span class="accent">.M</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-page="skills">Skills</a></li>
+        <li><a href="#education" class="nav-link" data-page="education">Education</a></li>
+        <li><a href="#certificates" class="nav-link" data-page="certificates">Certificates</a></li>
+        <li><a href="#projects" class="nav-link" data-page="projects">Projects</a></li>
+        <li><a href="#resume" class="nav-link" data-page="resume">Resume</a></li>
+        <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+      </ul>
+
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Main Multi-Page Content -->
+  <main class="container">
+    <!-- PAGE 1: HOME -->
+    <section id="home" class="page active">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="badge">
+            <span class="pulse-dot"></span> Creative Mind | Tech Enthusiast | Future Developer
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <br />
+            <span class="gradient-text">Kavyashree M.</span>
+          </h1>
+          <p class="hero-subtitle">
+            B.Sc Computer Science Student | Creative Thinker | <span id="typing-text" class="accent"></span><span class="cursor">|</span>
+          </p>
+          <p class="hero-desc">
+            Passionate about technology, programming, and creative problem-solving. Building modern web experiences and exploring AI & emerging technologies.
+          </p>
+
+          <div class="cta-group">
+            <button class="btn btn-primary" data-goto="about">
+              Explore My Journey <i data-lucide="arrow-right"></i>
+            </button>
+            <button class="btn btn-secondary" data-goto="resume">
+              <i data-lucide="download"></i> Download Resume
+            </button>
+            <button class="btn btn-ghost" data-goto="contact">
+              Contact Me
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <!-- Replace src in script.js PORTFOLIO_CONFIG.profilePhoto -->
+              <img id="hero-photo" src="" alt="Kavyashree M." />
+              <div id="hero-photo-fallback" class="photo-fallback">KM</div>
+            </div>
+            <div class="float-badge float-1"><i data-lucide="code-2"></i> Python</div>
+            <div class="float-badge float-2"><i data-lucide="database"></i> MongoDB</div>
+            <div class="float-badge float-3"><i data-lucide="sparkles"></i> Web Dev</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">
+        <span>Scroll or use the menu to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: ABOUT -->
+    <section id="about" class="page">
+      <div class="section-header">
+        <span class="section-tag">Get To Know Me</span>
+        <h2>About <span class="gradient-text">Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="glass card about-photo-card">
+          <div class="avatar-square">
+            <img id="about-photo" src="" alt="Kavyashree M." />
+            <div id="about-photo-fallback" class="photo-fallback">KM</div>
+          </div>
+          <h3>Kavyashree M.</h3>
+          <p class="muted">B.Sc. Computer Science Student</p>
+          <p class="small muted">Agurchand Manmull Jain College</p>
+        </div>
+
+        <div class="glass card about-text-card">
+          <p>
+            I am Kavyashree M., a Computer Science student with a strong interest in technology, programming, and creative problem-solving. I enjoy exploring modern technologies and developing my technical skills through continuous learning and practical projects.
+          </p>
+          <p>
+            I have experience with Python, HTML, CSS, and MS Excel, and I am continuously expanding my knowledge in web development and emerging technologies.
+          </p>
+          <p>
+            I consider myself a creative, dedicated, and quick-learning individual who enjoys combining technical knowledge with innovative ideas.
+          </p>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-num">1st Year</span>
+              <span class="stat-label">B.Sc CS</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">10</span>
+              <span class="stat-label">Certificates & Records</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">Python & Web</span>
+              <span class="stat-label">Core Focus</span>
+            </div>
+          </div>
+
+          <div class="interests">
+            <h4>Personal Interests</h4>
+            <div class="tag-group">
+              <span class="tag">Web Development</span>
+              <span class="tag">AI & Vector Search</span>
+              <span class="tag">Creative UI/UX</span>
+              <span class="tag">Problem Solving</span>
+              <span class="tag">Continuous Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: SKILLS -->
+    <section id="skills" class="page">
+      <div class="section-header">
+        <span class="section-tag">Capabilities</span>
+        <h2>My <span class="gradient-text">Skills</span></h2>
+        <p class="muted">Technical tools and core strengths I work with and actively learn.</p>
+      </div>
+      <div class="skills-grid" id="skills-container"></div>
+    </section>
+
+    <!-- PAGE 4: EDUCATION -->
+    <section id="education" class="page">
+      <div class="section-header">
+        <span class="section-tag">Academic Journey</span>
+        <h2>Education <span class="gradient-text">Timeline</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="glass card">
+            <span class="timeline-badge">Current • First Year</span>
+            <h3>B.Sc. Computer Science</h3>
+            <p class="accent-text">Agurchand Manmull Jain College</p>
+            <p class="muted">University of Madras • Chennai, Tamil Nadu</p>
+            <p class="desc">
+              Building a strong foundation in programming, mathematics, communication, and core computer science principles.
+            </p>
+            <div class="tag-group">
+              <span class="tag">Python Programming</span>
+              <span class="tag">Mathematics</span>
+              <span class="tag">Tamil</span>
+              <span class="tag">English</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: CERTIFICATES -->
+    <section id="certificates" class="page">
+      <div class="section-header">
+        <span class="section-tag">Credentials</span>
+        <h2>Certifications & <span class="gradient-text">Learning</span></h2>
+        <p class="muted">Filter by category and click any card to preview details.</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="mongodb">MongoDB</button>
+        <button class="filter-btn" data-filter="additional">Additional</button>
+      </div>
+
+      <div class="certs-grid" id="certs-container"></div>
+    </section>
+
+    <!-- PAGE 6: PROJECTS -->
+    <section id="projects" class="page">
+      <div class="section-header">
+        <span class="section-tag">Showcase</span>
+        <h2>My <span class="gradient-text">Projects</span></h2>
+        <p class="muted">Practical web projects and upcoming builds.</p>
+      </div>
+
+      <div class="projects-grid" id="projects-container"></div>
+    </section>
+
+    <!-- PAGE 7: RESUME -->
+    <section id="resume" class="page">
+      <div class="section-header">
+        <span class="section-tag">Curriculum Vitae</span>
+        <h2>My <span class="gradient-text">Resume</span></h2>
+        <div class="cta-center">
+          <button class="btn btn-primary" id="download-resume-btn">
+            <i data-lucide="download"></i> Download Resume (PDF)
+          </button>
+          <button class="btn btn-secondary" onclick="window.print()">
+            <i data-lucide="printer"></i> Print / Save as PDF
+          </button>
+        </div>
+      </div>
+
+      <div class="glass card resume-sheet">
+        <div class="resume-top">
+          <div>
+            <h2>Kavyashree M.</h2>
+            <p class="accent-text">B.Sc Computer Science Student | Aspiring Developer</p>
+          </div>
+          <div class="resume-contact muted" id="resume-contact-info"></div>
+        </div>
+
+        <div class="resume-block">
+          <h4>Summary</h4>
+          <p>
+            Computer Science student with a strong interest in technology, programming, and creative problem-solving. Experienced with Python, HTML, CSS, and MS Excel, continuously expanding knowledge in web development and emerging technologies.
+          </p>
+        </div>
+
+        <div class="resume-block">
+          <h4>Education</h4>
+          <p><strong>B.Sc. Computer Science (First Year)</strong> — Agurchand Manmull Jain College, University of Madras</p>
+          <p class="muted small">Subjects: Python Programming, Mathematics, Tamil, English</p>
+        </div>
+
+        <div class="resume-block">
+          <h4>Technical Skills</h4>
+          <p><strong>Programming:</strong> Python, HTML, CSS, JavaScript (Learning)</p>
+          <p><strong>Tools:</strong> Microsoft Excel, VS Code, GitHub, MongoDB</p>
+          <p><strong>Additional:</strong> Data Entry, Internet & Email, Basic Programming, Creative Problem Solving</p>
+        </div>
+
+        <div class="resume-block">
+          <h4>Projects</h4>
+          <p><strong>Student Expense Tracker</strong> (HTML, CSS, JavaScript) — A beginner-friendly web project designed to track and organize student expenses.</p>
+        </div>
+
+        <div class="resume-block">
+          <h4>Certifications & Completion Records</h4>
+          <ul class="resume-list" id="resume-certs-list"></ul>
+        </div>
+
+        <div class="resume-block">
+          <h4>Languages</h4>
+          <p>Tamil, English</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 8: CONTACT -->
+    <section id="contact" class="page">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Contact <span class="gradient-text">Me</span></h2>
+        <p class="muted">Have a question, project idea, or opportunity? Reach out below.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="glass card contact-info">
+          <h3>Let's Connect</h3>
+          <p class="muted">Update your actual email, LinkedIn, and GitHub links inside <code>script.js</code> under <code>PORTFOLIO_CONFIG</code>.</p>
+
+          <div class="social-links" id="social-links-container"></div>
+        </div>
+
+        <form class="glass card contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="What is this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <i data-lucide="send"></i> Send Message
+          </button>
+          <div id="form-status" class="form-status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Certificate Preview Modal -->
+  <div class="modal-backdrop" id="cert-modal">
+    <div class="modal glass">
+      <button class="modal-close" id="modal-close" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <span class="timeline-badge" id="modal-type"></span>
+      <h3 id="modal-title"></h3>
+      <p class="muted" id="modal-issuer"></p>
+      <p class="desc" id="modal-note"></p>
+      <div class="modal-actions" id="modal-actions"></div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Kavyashree M. • Built with Cyber-Tech Design</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
