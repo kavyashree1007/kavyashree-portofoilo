@@ -110,7 +110,7 @@ const CERTIFICATES_DATA = [
     type: "Badge / Certificate",
     date: "Add issue date",
     verifyUrl: "",
-    fileUrl: "",
+    fileUrl: "calude101.png",
     note: "Completion badge on Claude Academy.",
   },
   {
@@ -120,7 +120,7 @@ const CERTIFICATES_DATA = [
     type: "Badge / Certificate",
     date: "Add issue date",
     verifyUrl: "",
-    fileUrl: "",
+    fileUrl: "caludecodeaction.png",
     note: "Completion badge on Claude Academy.",
   },
   {
@@ -130,7 +130,7 @@ const CERTIFICATES_DATA = [
     type: "Badge / Certificate",
     date: "Add issue date",
     verifyUrl: "",
-    fileUrl: "",
+    fileUrl: "calude code in action.png",
     note: "Completion badge on Claude Academy.",
   },
   {
