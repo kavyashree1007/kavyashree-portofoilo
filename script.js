@@ -2,7 +2,7 @@
    CENTRAL CONFIGURATION — EDIT YOUR REAL DETAILS HERE
    ========================================================= */
 const PORTFOLIO_CONFIG = {
-  profilePhoto: "", // e.g., "assets/profile.jpg" (leave empty for KM initials)
+  profilePhoto: "profile.jpg.jpeg", // e.g., "assets/profile.jpg" (leave empty for KM initials)
   resumePdfUrl: "", // e.g., "assets/Kavyashree_Resume.pdf"
   email: "your.email@example.com",
   linkedin: "",     // e.g., "https://www.linkedin.com/in/your-username"
