@@ -870,3 +870,22 @@ h1, h2, h3, h4, .logo {
   }
   .resume-block h4, .accent-text { color: #000 !important; }
 }
+/* Scroll reveal safe (keep top menu visible) */
+header, nav, .navbar, .navbar-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.scroll-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.scroll-item.show {
+  opacity: 1;
+  transform: translateY(0);
+}
