@@ -4,9 +4,11 @@
 const PORTFOLIO_CONFIG = {
   profilePhoto: "profile.jpg.jpeg", // e.g., "assets/profile.jpg" (leave empty for KM initials)
   resumePdfUrl: "", // e.g., "assets/Kavyashree_Resume.pdf"
-  email: "your.email@example.com",
-  linkedin: "",     // e.g., "https://www.linkedin.com/in/your-username"
-  github: "",       // e.g., "https://github.com/your-username"
+  portfolio: {
+  email: "kavyashreea1007@gmail.com",
+  linkedin: "https://www.linkedin.com/in/kavya-shree-512384424?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+  github: "https://github.com/kavyashreea1007-collab"
+}
 };
 
 const SKILLS_DATA = [
