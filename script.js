@@ -6,7 +6,7 @@ const PORTFOLIO_CONFIG = {
   resumePdfUrl: "", // e.g., "assets/Kavyashree_Resume.pdf"
   email: "kavyashreea1007@gmail.com",
   linkedin: "https://www.linkedin.com/in/kavya-shree-512384424?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
-  github: "https://github.com/kavyashreea1007-collab"
+  github: "https://github.com/kavyashreea1007"
 };
 const SKILLS_DATA = [
   {
