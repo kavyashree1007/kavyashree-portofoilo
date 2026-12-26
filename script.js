@@ -552,3 +552,26 @@ function initParticlesCanvas() {
   }
   animate();
 }
+/* Scroll one-by-one reveal (header/menu skip) */
+const scrollItems = document.querySelectorAll(
+  "section .card, section .cert-card, .timeline-item, .scroll-item"
+);
+
+const scrollObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry, index) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add("show"), index * 120);
+        scrollObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.15 }
+);
+
+scrollItems.forEach((el) => {
+  if (!el.closest("header, nav, .navbar")) {
+    el.classList.add("scroll-item");
+    scrollObserver.observe(el);
+  }
+});
