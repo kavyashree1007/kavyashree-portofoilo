@@ -552,9 +552,34 @@ function initParticlesCanvas() {
   }
   animate();
 }
-/* Scroll one-by-one reveal (header/menu skip) */
-const scrollItems = document.querySelectorAll(
-  "section .card, section .cert-card, .timeline-item, .scroll-item"
+(() => {
+  const targets = document.querySelectorAll(
+    "main section, section .section-header, section .card, section .cert-card, section .project-card, section .timeline-item, section .skill-item, section p, section li"
+  );
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      let delay = 0;
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        setTimeout(() => el.classList.add("is-shown"), delay);
+        delay += 90;
+        observer.unobserve(el);
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  targets.forEach((el) => {
+    if (el.closest("header, nav, .navbar, .navbar-wrapper, #home, .hero")) {
+      el.classList.add("is-shown");
+      return;
+    }
+    el.classList.add("reveal-detail");
+    observer.observe(el);
+  });
+})();
 );
 
 const scrollObserver = new IntersectionObserver(
