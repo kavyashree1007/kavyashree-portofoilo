@@ -50,7 +50,7 @@ const CERTIFICATES_DATA = [
     type: "Certificate",
     date: "Add issue date",
     verifyUrl: "",
-    fileUrl: "",
+    fileUrl: "AI and innovationmongoDB.png",
     note: "MongoDB digital badge / learning completion.",
   },
   {
@@ -60,7 +60,7 @@ const CERTIFICATES_DATA = [
     type: "Certificate",
     date: "Add issue date",
     verifyUrl: "",
-    fileUrl: "",
+    fileUrl: "AI Agents with mongoDB.jpeg.png",
     note: "MongoDB learning badge.",
   },
   {
@@ -70,7 +70,7 @@ const CERTIFICATES_DATA = [
     type: "Certificate",
     date: "Add issue date",
     verifyUrl: "",
-    fileUrl: "",
+    fileUrl: "RAG with mongoDB.jpeg",
     note: "MongoDB learning badge.",
   },
   {
@@ -80,7 +80,7 @@ const CERTIFICATES_DATA = [
     type: "Certificate",
     date: "Add issue date",
     verifyUrl: "",
-    fileUrl: "",
+    fileUrl: "MongoDB vector seach fundamentals.jpeg",
     note: "MongoDB digital badge for Vector Search.",
   },
   {
@@ -90,7 +90,7 @@ const CERTIFICATES_DATA = [
     type: "Certificate",
     date: "Add issue date",
     verifyUrl: "",
-    fileUrl: "",
+    fileUrl: "MongoDB basic for students.jpeg",
     note: "MongoDB Student badge.",
   },
   {
