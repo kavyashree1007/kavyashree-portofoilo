@@ -580,23 +580,27 @@ function initParticlesCanvas() {
     observer.observe(el);
   });
 })();
-);
+(() => {
+  const els = Array.from(
+    document.querySelectorAll("section .card, section .cert-card, section .project-card, section .timeline-item, section .skill-item, section .section-header, section p")
+  ).filter((el) => !el.closest("header, nav, .navbar, .navbar-wrapper, #home, .hero"));
 
-const scrollObserver = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((entry, index) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => entry.target.classList.add("show"), index * 120);
-        scrollObserver.unobserve(entry.target);
+  els.forEach((el) => el.classList.add("reveal-detail"));
+
+  const showVisible = () => {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    let step = 0;
+    els.forEach((el) => {
+      if (el.classList.contains("is-shown")) return;
+      const top = el.getBoundingClientRect().top;
+      if (top < vh * 0.92) {
+        setTimeout(() => el.classList.add("is-shown"), step);
+        step += 85;
       }
     });
-  },
-  { threshold: 0.15 }
-);
+  };
 
-scrollItems.forEach((el) => {
-  if (!el.closest("header, nav, .navbar")) {
-    el.classList.add("scroll-item");
-    scrollObserver.observe(el);
-  }
-});
+  window.addEventListener("scroll", showVisible, { passive: true });
+  window.addEventListener("load", showVisible);
+  setTimeout(showVisible, 300);
+})();
